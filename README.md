@@ -140,9 +140,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
 | [0844-backspace-string-compare](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0844-backspace-string-compare) |
 ## Simulation
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0844-backspace-string-compare) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
