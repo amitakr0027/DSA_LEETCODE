@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [1901-find-a-peak-element-ii](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/0042-trapping-rain-water) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amitakr0027/DSA_LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
